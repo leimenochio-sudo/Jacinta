@@ -5,22 +5,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jacinta | Tienda de ropa</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap">
+    <link rel="icon" href="assets/logo.png" type="image/png">
+    <link rel="stylesheet" href="./styles/styles.css">
 </head>
 
-<body>
-    <!-- 1. Crea un header con una etiqueta <nav> -->
-    <!-- Dentro del nav, crea una lista con enlaces que apunten a #sobre-mi y #proyectos -->
+<body class="pagina">
+
 
     <header>
-        <img src="assets/logo.png" alt="Logo de Jacinta" width="150">
+        <img src="assets/logo.png" alt="Logo de Jacinta" class="logo">
         <p>Jacinta</p>
         <nav>
-            <ul>
-                <li><a href="./index.html">Inicio</a></li>
-                <li><a href="./pages/nosotros.html">Nosotros</a></li>
-                <li><a href="./pages/productos.html">Productos</a></li>
-                <li><a href="./pages/contacto.html">Contacto</a></li>
-                <li><a href="./pages/ubicacion.html">Ubicación</a></li>
+            <ul class="menu">
+                <li><a class="enlace" href="./index.html">Inicio</a></li>
+                <li><a class="enlace" href="./pages/nosotros.html">Nosotros</a></li>
+                <li><a class="enlace" href="./pages/productos.html">Productos</a></li>
+                <li><a class="enlace" href="./pages/contacto.html">Contacto</a></li>
+                <li><a class="enlace" href="./pages/ubicacion.html">Ubicación</a></li>
             </ul>
         </nav>
 
@@ -29,15 +31,11 @@
 
     <main>
         <section>
-            <h1>Bienvenidas a Jacinta</h1>
+            <h1 class="titulo">Bienvenidas a Jacinta</h1>
             <p>Somos una tienda de ropa femenina. Conocé nuestras prendas y encontrá opciones para tu día a día.</p>
         </section>
-        <!-- 2. Crea una sección con id="sobre-mi" -->
-        <!-- Dentro, inserta una imagen usando <figure> y <figcaption> -->
-        <!-- No olvides el atributo 'alt' descriptivo en la imagen -->
-        <!-- Debajo de la imagen, agrega un video de presentación con <video> y el atributo controls -->
-        <section id="nuestra-tienda">
-            <h2>Nuestra tienda</h2>
+        <section class="nuestra-tienda">
+            <h2 class="subtitulo">Nuestra tienda</h2>
             <p>En Jacinta ofrecemos ropa femenina y te ayudamos a elegir prendas según tus gustos.</p>
             <figure>
                 <img src="assets/tiendaderopa.jpeg" alt="imagen de las perchas con ropa" width="500">
@@ -46,13 +44,12 @@
 
         </section>
 
-        <!-- 3. Crea una sección con id="proyectos" -->
-        <!-- Agrega un enlace externo a GitHub que se abra en una pestaña nueva -->
+
         <section id="servicios">
-            <h2>Nuestros servicios</h2>
+            <h2 class="subtitulo">Nuestros servicios</h2>
 
             <article>
-                <h3>Asesoramiento para elegir tus prendas</h3>
+                <h3 class="titulo-secundario">Asesoramiento para elegir tus prendas</h3>
                 <p>Te ayudamos a encontrar opciones para vos.</p>
                 <ul>
                     <li>Asesoramiento de talles.</li>
@@ -63,11 +60,16 @@
         </section>
     </main>
 
-    <footer>
+    <footer class="pie-pagina">
         <p>&copy; 2026 Jacinta. Todos los derechos reservados.</p>
-        <a href="https://www.instagram.com/jacinta_97_/" target="_blank" rel="noopener noreferrer">
-            Instagram
-        </a>
+
+        <ul class="redes-sociales">
+            <li>
+                <a href="https://www.instagram.com/jacinta_97_/" target="_blank" rel="noopener noreferrer">
+                    <img src="./assets/logos/instagram.png" alt="Instagram de Jacinta" class="rrss">
+                </a>
+            </li>
+        </ul>
     </footer>
 </body>
 
