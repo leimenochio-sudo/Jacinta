@@ -1,0 +1,176 @@
+/* Reset general */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Estilos generales */
+
+.pagina {
+    background-color: #F5F1E8;
+    color: #39452F;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+/* Logo de la marca */
+
+.logo {
+    height: 10vh;
+    width: auto;
+}
+
+/* Redes sociales */
+
+.rrss {
+    height: 5vh;
+    width: auto;
+}
+/* Títulos y subtítulos */
+
+.titulo {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #39452F;
+}
+
+.subtitulo {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #586342;
+}
+
+.titulo-secundario {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #805A38;
+}
+/* Menú de navegación */
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+.enlace {
+    color: #39452F;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* Pie de página */
+
+.pie-pagina {
+    background-color: #39452F;
+    color: #F5F1E8;
+    text-align: center;
+    padding: 1rem;
+}
+
+.redes-sociales {
+    list-style: none;
+    padding: 0;
+}
+/* Encabezado con Flexbox */
+
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    border-bottom: 1px solid #586342;
+}
+
+/* Secciones de contenido */
+
+.seccion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Tarjeta de contacto */
+
+.tarjeta-contacto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+    background-color: #FFFFFF;
+    border: 1px solid #586342;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Formulario de contacto */
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+    text-align: left;
+}
+
+/* Campos del formulario */
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.entrada {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #586342;
+    border-radius: 6px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    color: #39452F;
+}
+
+/* Botón de enviar */
+
+.boton {
+    background-color: #39452F;
+    color: #F5F1E8;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+/* Lista de servicios */
+
+.servicios ul {
+    list-style-position: inside;
+}
+
+/* Imágenes adaptables */
+
+figure img {
+    max-width: 100%;
+    height: auto;
+}
