@@ -174,12 +174,6 @@
     list-style-position: inside;
 }
 
-/* Imágenes adaptables */
-
-figure img {
-    max-width: 100%;
-    height: auto;
-}
 
 /* Imágenes responsive */
 
