@@ -5,6 +5,7 @@
     padding: 0;
     box-sizing: border-box;
 }
+
 /* Estilos generales */
 
 .pagina {
@@ -29,6 +30,7 @@
     height: 5vh;
     width: auto;
 }
+
 /* Títulos y subtítulos */
 
 .titulo {
@@ -48,6 +50,7 @@
     font-weight: 600;
     color: #805A38;
 }
+
 /* Menú de navegación */
 
 .menu {
@@ -80,11 +83,13 @@
     list-style: none;
     padding: 0;
 }
+
 /* Encabezado con Flexbox */
 
 .encabezado {
     display: flex;
-    justify-content: space-between;
+    flex-direction: column;
+    justify-content: center;
     align-items: center;
     flex-wrap: wrap;
     gap: 20px;
@@ -162,6 +167,7 @@
     font-weight: 600;
     cursor: pointer;
 }
+
 /* Lista de servicios */
 
 .servicios ul {
@@ -173,4 +179,100 @@
 figure img {
     max-width: 100%;
     height: auto;
+}
+
+/* Imágenes responsive */
+
+.imagen-responsive {
+    max-width: 100%;
+    height: auto;
+}
+
+/* PREENTREGA 4 - CSS GRID */
+
+/* Diseño de inicio para celulares y tablets */
+
+.grid-inicio {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "bienvenida"
+        "tienda"
+        "servicios";
+    gap: 20px;
+}
+
+.bienvenida {
+    grid-area: bienvenida;
+}
+
+.nuestra-tienda {
+    grid-area: tienda;
+}
+
+.servicios {
+    grid-area: servicios;
+}
+
+/* Diseño de contacto para celulares y tablets */
+
+.contacto {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "titulo"
+        "descripcion"
+        "foto"
+        "formulario";
+    gap: 20px;
+    justify-items: center;
+    align-items: center;
+}
+
+.contacto>.titulo {
+    grid-area: titulo;
+}
+
+.descripcion-contacto {
+    grid-area: descripcion;
+}
+
+.foto-contacto {
+    grid-area: foto;
+    width: 100%;
+    max-width: 500px;
+}
+
+.tarjeta-contacto {
+    grid-area: formulario;
+}
+
+/* Diseño para escritorio desde 1024px */
+
+@media (min-width: 1024px) {
+    .encabezado {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    /* Página de inicio */
+
+    .grid-inicio {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "bienvenida bienvenida"
+            "tienda servicios";
+        gap: 30px;
+    }
+
+    /* Página de contacto */
+
+    .contacto {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "titulo titulo"
+            "descripcion descripcion"
+            "foto formulario";
+        gap: 30px;
+    }
 }
