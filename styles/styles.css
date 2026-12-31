@@ -510,3 +510,45 @@
     background-color: #128C7E;
     transform: scale(0.95);
 }
+
+/* Mejoras responsive para celulares pequeños */
+
+@media (max-width: 480px) {
+
+    .encabezado {
+        padding: 12px;
+    }
+
+    .titulo {
+        font-size: 2rem;
+    }
+
+    .subtitulo {
+        font-size: 1.5rem;
+    }
+
+    .seccion {
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .tarjeta-contacto {
+        padding: 15px;
+        min-width: 0;
+    }
+
+    .formulario {
+        padding: 10px;
+    }
+
+    .boton {
+        padding: 12px 20px;
+    }
+
+    .whatsapp-flotante {
+        width: 50px;
+        height: 50px;
+        bottom: 15px;
+        right: 15px;
+    }
+}
