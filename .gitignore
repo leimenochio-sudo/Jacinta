@@ -1,0 +1,6 @@
+
+# Archivos de macOS
+.DS_Store
+
+# Configuración local de VS Code
+.vscode/
