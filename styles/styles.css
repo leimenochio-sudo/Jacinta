@@ -270,3 +270,243 @@
         gap: 30px;
     }
 }
+
+/* PREENTREGA 5 - BOOTSTRAP */
+
+/* Carrusel de imágenes */
+
+.carrusel-jacinta {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(57, 69, 47, 0.2);
+}
+
+.carrusel-jacinta .carousel-item img {
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Acordeón de servicios */
+
+.acordeon-jacinta {
+    width: 100%;
+    max-width: 550px;
+    text-align: left;
+
+    --bs-accordion-bg: #FFFFFF;
+    --bs-accordion-color: #39452F;
+    --bs-accordion-border-color: #586342;
+    --bs-accordion-border-radius: 12px;
+    --bs-accordion-btn-color: #39452F;
+    --bs-accordion-active-bg: #39452F;
+    --bs-accordion-active-color: #F5F1E8;
+    --bs-accordion-btn-focus-box-shadow:
+        0 0 0 3px rgba(88, 99, 66, 0.35);
+}
+
+.acordeon-jacinta .accordion-button {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    padding: 20px;
+}
+
+.acordeon-jacinta .accordion-body {
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.acordeon-jacinta .accordion-button:not(.collapsed)::after {
+    filter: brightness(0) invert(1);
+}
+
+/* Tarjetas de productos */
+
+.tarjeta-producto {
+    background-color: #FFFFFF;
+    border: 1px solid #586342;
+    border-radius: 15px;
+    overflow: hidden;
+    color: #39452F;
+    box-shadow: 0 4px 12px rgba(57, 69, 47, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-producto .card-img-top {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+.tarjeta-producto .card-body {
+    padding: 25px;
+    gap: 15px;
+}
+
+.tarjeta-producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(57, 69, 47, 0.25);
+}
+
+/* PREENTREGA 5 - ESTADOS INTERACTIVOS */
+
+/* Enlaces del menú de navegación */
+
+.enlace {
+    transition: color 0.3s ease,
+        background-color 0.3s ease;
+    border-radius: 6px;
+}
+
+.enlace:hover {
+    color: #805A38;
+    background-color: #E8E3D6;
+}
+
+.enlace:focus {
+    color: #805A38;
+    outline: 2px solid #586342;
+    outline-offset: 4px;
+}
+
+.enlace:active {
+    color: #FFFFFF;
+    background-color: #39452F;
+}
+
+/* Botones del sitio */
+
+.boton {
+    transition: background-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #586342;
+    color: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+.boton:focus {
+    background-color: #586342;
+    color: #FFFFFF;
+    outline: 3px solid #805A38;
+    outline-offset: 3px;
+}
+
+.boton:active {
+    background-color: #805A38;
+    color: #FFFFFF;
+    transform: scale(0.96);
+}
+
+/* Campos del formulario */
+
+.entrada {
+    transition: border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.entrada:focus {
+    border-color: #805A38;
+    outline: 2px solid #805A38;
+    outline-offset: 2px;
+    box-shadow: 0 0 8px rgba(128, 90, 56, 0.3);
+}
+
+/* Interacción de las tarjetas */
+
+.tarjeta-producto:focus-within {
+    box-shadow: 0 0 12px rgba(57, 69, 47, 0.4);
+}
+
+.tarjeta-producto:active {
+    transform: scale(0.98);
+}
+
+/* Redes sociales */
+
+.rrss {
+    transition: transform 0.3s ease;
+}
+
+.rrss:hover,
+.redes-sociales a:focus .rrss {
+    transform: scale(1.15);
+}
+
+.redes-sociales a:active .rrss {
+    transform: scale(0.95);
+}
+
+/* Imagen de Nosotros */
+
+.imagen-nosotros {
+    width: 100%;
+    max-width: 450px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+}
+
+/* Imagen de Ubicación */
+
+.imagen-ubicacion {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 15px;
+}
+
+/* Imagen de Contacto */
+
+.imagen-contacto {
+    width: 100%;
+    max-width: 500px;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+}
+
+/* WhatsApp flotante */
+
+.whatsapp-flotante {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background-color: #25D366;
+    color: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.whatsapp-flotante:hover {
+    background-color: #1DA851;
+    color: #FFFFFF;
+    transform: scale(1.1);
+}
+
+.whatsapp-flotante:focus {
+    outline: 3px solid #39452F;
+    outline-offset: 4px;
+}
+
+.whatsapp-flotante:active {
+    background-color: #128C7E;
+    transform: scale(0.95);
+}
