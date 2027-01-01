@@ -1,0 +1,35 @@
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+.menu {
+    @include m.centrar;
+    flex-wrap: wrap;
+    gap: v.$espacio;
+    list-style: none;
+    padding: 0;
+}
+
+.enlace {
+    color: v.$verde;
+    text-decoration: none;
+    font-size: v.$tam-base;
+    font-weight: v.$seminegrita;
+    transition: color v.$transicion, background-color v.$transicion;
+    border-radius: v.$radio-campo;
+
+    &:hover {
+        color: v.$marron;
+        background-color: v.$fondo-hover;
+    }
+
+    &:focus {
+        color: v.$marron;
+        outline: v.$linea solid v.$oliva;
+        outline-offset: v.$separacion;
+    }
+
+    &:active {
+        color: v.$blanco;
+        background-color: v.$verde;
+    }
+}

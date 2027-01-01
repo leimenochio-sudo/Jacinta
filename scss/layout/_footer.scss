@@ -1,0 +1,28 @@
+@use "../utilities/variables" as v;
+
+.pie-pagina {
+    background-color: v.$verde;
+    color: v.$crema;
+    text-align: center;
+    padding: v.$tam-base;
+}
+
+.redes-sociales {
+    list-style: none;
+    padding: 0;
+}
+
+.rrss {
+    height: v.$alto-redes;
+    width: auto;
+    transition: transform v.$transicion;
+}
+
+.rrss:hover,
+.redes-sociales a:focus .rrss {
+    transform: scale(v.$zoom-redes);
+}
+
+.redes-sociales a:active .rrss {
+    transform: scale(v.$presionado);
+}

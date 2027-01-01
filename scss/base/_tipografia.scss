@@ -1,0 +1,27 @@
+@use "../utilities/variables" as v;
+
+.titulo {
+    font-size: v.$titulo;
+    font-weight: v.$negrita;
+    color: v.$verde;
+
+    @media (max-width: v.$celular) {
+        font-size: v.$titulo-movil;
+    }
+}
+
+.subtitulo {
+    font-size: v.$subtitulo;
+    font-weight: v.$seminegrita;
+    color: v.$oliva;
+
+    @media (max-width: v.$celular) {
+        font-size: v.$subtitulo-movil;
+    }
+}
+
+.titulo-secundario {
+    font-size: v.$secundario;
+    font-weight: v.$seminegrita;
+    color: v.$marron;
+}

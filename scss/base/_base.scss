@@ -1,0 +1,16 @@
+@use "../utilities/variables" as v;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.pagina {
+    background-color: v.$crema;
+    color: v.$verde;
+    font-family: v.$fuente;
+    font-size: v.$tam-base;
+    font-weight: v.$normal;
+    line-height: v.$interlineado;
+}
