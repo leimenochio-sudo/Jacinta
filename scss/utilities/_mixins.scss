@@ -1,0 +1,11 @@
+@mixin centrar($direccion: null) {
+    display: flex;
+    flex-direction: $direccion;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin recorte($proporcion) {
+    aspect-ratio: $proporcion;
+    object-fit: cover;
+}

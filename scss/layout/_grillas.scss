@@ -1,0 +1,76 @@
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+.seccion {
+    @include m.centrar(column);
+    gap: v.$espacio;
+    padding: v.$espacio;
+    margin-bottom: v.$espacio-lg;
+    text-align: center;
+}
+
+.grid-inicio {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "bienvenida" "tienda" "servicios";
+    gap: v.$espacio;
+
+    @media (min-width: v.$escritorio) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas: "bienvenida bienvenida" "tienda servicios";
+        gap: v.$espacio-lg;
+    }
+}
+
+.bienvenida {
+    grid-area: bienvenida;
+}
+
+.nuestra-tienda {
+    grid-area: tienda;
+}
+
+.servicios {
+    grid-area: servicios;
+
+    ul {
+        list-style-position: inside;
+    }
+}
+
+.contacto {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "titulo" "descripcion" "foto" "formulario";
+    gap: v.$espacio;
+    justify-items: center;
+    align-items: center;
+
+    @media (min-width: v.$escritorio) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas: "titulo titulo" "descripcion descripcion" "foto formulario";
+        gap: v.$espacio-lg;
+    }
+
+    & > .titulo {
+        grid-area: titulo;
+    }
+}
+
+.descripcion-contacto {
+    grid-area: descripcion;
+}
+
+.foto-contacto {
+    grid-area: foto;
+    width: v.$ancho-total;
+    max-width: v.$ancho-foto;
+}
+
+// Contacto también usa .seccion. Esta regla debe prevalecer en móvil.
+@media (max-width: v.$celular) {
+    .seccion {
+        padding: v.$espacio-sm;
+        gap: v.$espacio-sm;
+    }
+}

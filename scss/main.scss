@@ -1,0 +1,14 @@
+// Único punto de entrada. Cada módulo importa sus propias dependencias.
+@use "utilities/variables";
+@use "utilities/mixins";
+@use "base/base";
+@use "base/tipografia";
+@use "layout/header";
+@use "layout/nav";
+@use "layout/footer";
+@use "layout/grillas";
+@use "components/cards";
+@use "components/forms";
+@use "components/buttons";
+@use "components/images";
+@use "components/bootstrap";

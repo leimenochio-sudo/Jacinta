@@ -1,0 +1,24 @@
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+.logo {
+    height: v.$alto-logo;
+    width: auto;
+}
+
+.encabezado {
+    @include m.centrar(column);
+    flex-wrap: wrap;
+    gap: v.$espacio;
+    padding: v.$espacio;
+    border-bottom: v.$borde;
+
+    @media (min-width: v.$escritorio) {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    @media (max-width: v.$celular) {
+        padding: v.$espacio-compacto;
+    }
+}

@@ -1,0 +1,54 @@
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+.tarjeta-contacto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: v.$espacio;
+    padding: v.$espacio-lg;
+    background-color: v.$blanco;
+    border: v.$borde;
+    border-radius: v.$radio-panel;
+    width: v.$ancho-total;
+    max-width: v.$ancho-contacto;
+    grid-area: formulario;
+
+    @media (max-width: v.$celular) {
+        padding: v.$espacio-sm;
+        min-width: 0;
+    }
+}
+
+.tarjeta-producto {
+    background-color: v.$blanco;
+    border: v.$borde;
+    border-radius: v.$radio-imagen;
+    overflow: hidden;
+    color: v.$verde;
+    box-shadow: v.$sombra-tarjeta;
+    transition: transform v.$transicion, box-shadow v.$transicion;
+
+    .card-img-top {
+        width: v.$ancho-total;
+        @include m.recorte(v.$proporcion-producto);
+    }
+
+    .card-body {
+        padding: v.$espacio-md;
+        gap: v.$espacio-sm;
+    }
+
+    &:hover {
+        transform: translateY(-1 * v.$elevacion);
+        box-shadow: v.$sombra-elevada;
+    }
+
+    &:focus-within {
+        box-shadow: v.$sombra-foco;
+    }
+
+    &:active {
+        transform: scale(v.$presion-tarjeta);
+    }
+}

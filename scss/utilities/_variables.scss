@@ -1,0 +1,84 @@
+// Paleta y valores compartidos de Jacinta
+$crema: #F5F1E8;
+$verde: #39452F;
+$oliva: #586342;
+$marron: #805A38;
+$blanco: #FFFFFF;
+$fondo-hover: #E8E3D6;
+$whatsapp: #25D366;
+$whatsapp-hover: #1DA851;
+$whatsapp-activo: #128C7E;
+
+// Tipografía
+$fuente: 'Montserrat', sans-serif;
+$tam-base: 1rem;
+$interlineado: 1.6;
+$seminegrita: 600;
+$negrita: 700;
+$normal: 400;
+
+// Movimiento y puntos de corte
+$transicion: 0.3s ease;
+$celular: 480px;
+$escritorio: 1024px;
+
+// Imágenes y superficies
+$proporcion-producto: 3 / 4;
+$proporcion-nosotros: 4 / 3;
+$proporcion-contacto: 4 / 5;
+$borde: 1px solid $oliva;
+$sombra-carrusel: 0 4px 15px rgba($verde, 0.2);
+$sombra-tarjeta: 0 4px 12px rgba($verde, 0.15);
+$sombra-elevada: 0 8px 20px rgba($verde, 0.25);
+$sombra-foco: 0 0 12px rgba($verde, 0.4);
+$sombra-campo: 0 0 8px rgba($marron, 0.3);
+$sombra-whatsapp: 0 4px 12px rgba(0, 0, 0, 0.2);
+$foco-acordeon: 0 0 0 3px rgba($oliva, 0.35);
+
+// Dimensiones y estados
+$ancho-total: 100%;
+$circulo: 50%;
+$nivel-flotante: 1000;
+$zoom: 1.1;
+$presionado: 0.95;
+$presion-boton: 0.96;
+$presion-tarjeta: 0.98;
+$zoom-redes: 1.15;
+
+// Tamaños de texto
+$titulo: 2.5rem;
+$subtitulo: 1.8rem;
+$secundario: 1.3rem;
+$titulo-movil: 2rem;
+$subtitulo-movil: 1.5rem;
+$icono: 32px;
+
+// Medidas de los componentes
+$flotante: 60px;
+$flotante-movil: 50px;
+$ancho-carrusel: 420px;
+$ancho-nosotros: 450px;
+$ancho-foto: 500px;
+$ancho-acordeon: 550px;
+$ancho-contacto: 600px;
+$alto-logo: 10vh;
+$alto-redes: 5vh;
+
+// Bordes y espaciado
+$linea: 2px;
+$foco: 3px;
+$separacion: 4px;
+$elevacion: 5px;
+$radio-campo: 6px;
+$radio-boton: 8px;
+$espacio-xs: 10px;
+$radio-panel: 12px;
+$espacio-sm: 15px;
+$espacio: 20px;
+$espacio-md: 25px;
+$espacio-lg: 30px;
+
+$espacio-compacto: 12px;
+$espacio-campo: 8px;
+$elevacion-boton: 3px;
+$radio-imagen: 15px;

@@ -1,0 +1,38 @@
+@use "../utilities/variables" as v;
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: v.$espacio;
+    padding: v.$espacio;
+    width: v.$ancho-total;
+    text-align: left;
+
+    @media (max-width: v.$celular) {
+        padding: v.$espacio-xs;
+    }
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: v.$espacio-campo;
+}
+
+.entrada {
+    width: v.$ancho-total;
+    padding: v.$espacio-compacto;
+    border: v.$borde;
+    border-radius: v.$radio-campo;
+    font-family: v.$fuente;
+    font-size: v.$tam-base;
+    color: v.$verde;
+    transition: border-color v.$transicion, box-shadow v.$transicion;
+
+    &:focus {
+        border-color: v.$marron;
+        outline: v.$linea solid v.$marron;
+        outline-offset: v.$linea;
+        box-shadow: v.$sombra-campo;
+    }
+}
