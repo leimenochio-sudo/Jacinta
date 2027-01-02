@@ -1,0 +1,44 @@
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+.carrusel-jacinta {
+    width: v.$ancho-total;
+    max-width: v.$ancho-carrusel;
+    border-radius: v.$radio-imagen;
+    overflow: hidden;
+    box-shadow: v.$sombra-carrusel;
+
+    .carousel-item img {
+        @include m.recorte(v.$proporcion-producto);
+        object-position: center;
+    }
+}
+
+.acordeon-jacinta {
+    width: v.$ancho-total;
+    max-width: v.$ancho-acordeon;
+    text-align: left;
+    --bs-accordion-bg: #{v.$blanco};
+    --bs-accordion-color: #{v.$verde};
+    --bs-accordion-border-color: #{v.$oliva};
+    --bs-accordion-border-radius: #{v.$radio-panel};
+    --bs-accordion-btn-color: #{v.$verde};
+    --bs-accordion-active-bg: #{v.$verde};
+    --bs-accordion-active-color: #{v.$crema};
+    --bs-accordion-btn-focus-box-shadow: #{v.$foco-acordeon};
+
+    .accordion-button {
+        font-family: v.$fuente;
+        font-weight: v.$seminegrita;
+        padding: v.$espacio;
+
+        &:not(.collapsed)::after {
+            filter: brightness(0) invert(1);
+        }
+    }
+
+    .accordion-body {
+        padding: v.$espacio;
+        line-height: v.$interlineado;
+    }
+}

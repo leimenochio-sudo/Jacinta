@@ -1,554 +1,432 @@
-/* Reset general */
-
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-
-/* Estilos generales */
 
 .pagina {
-    background-color: #F5F1E8;
-    color: #39452F;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 1rem;
-    font-weight: 400;
-    line-height: 1.6;
+  background-color: #F5F1E8;
+  color: #39452F;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
 }
-
-/* Logo de la marca */
-
-.logo {
-    height: 10vh;
-    width: auto;
-}
-
-/* Redes sociales */
-
-.rrss {
-    height: 5vh;
-    width: auto;
-}
-
-/* Títulos y subtítulos */
 
 .titulo {
-    font-size: 2.5rem;
-    font-weight: 700;
-    color: #39452F;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #39452F;
+}
+@media (max-width: 480px) {
+  .titulo {
+    font-size: 2rem;
+  }
 }
 
 .subtitulo {
-    font-size: 1.8rem;
-    font-weight: 600;
-    color: #586342;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #586342;
+}
+@media (max-width: 480px) {
+  .subtitulo {
+    font-size: 1.5rem;
+  }
 }
 
 .titulo-secundario {
-    font-size: 1.3rem;
-    font-weight: 600;
-    color: #805A38;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #805A38;
 }
 
-/* Menú de navegación */
+.logo {
+  height: 10vh;
+  width: auto;
+}
+
+.encabezado {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  border-bottom: 1px solid #586342;
+}
+@media (min-width: 1024px) {
+  .encabezado {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+@media (max-width: 480px) {
+  .encabezado {
+    padding: 12px;
+  }
+}
 
 .menu {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    list-style: none;
-    padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
 }
 
 .enlace {
-    color: #39452F;
-    text-decoration: none;
-    font-size: 1rem;
-    font-weight: 600;
+  color: #39452F;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: color 0.3s ease, background-color 0.3s ease;
+  border-radius: 6px;
+}
+.enlace:hover {
+  color: #805A38;
+  background-color: #E8E3D6;
+}
+.enlace:focus {
+  color: #805A38;
+  outline: 2px solid #586342;
+  outline-offset: 4px;
+}
+.enlace:active {
+  color: #FFFFFF;
+  background-color: #39452F;
 }
 
-/* Pie de página */
-
 .pie-pagina {
-    background-color: #39452F;
-    color: #F5F1E8;
-    text-align: center;
-    padding: 1rem;
+  background-color: #39452F;
+  color: #F5F1E8;
+  text-align: center;
+  padding: 1rem;
 }
 
 .redes-sociales {
-    list-style: none;
-    padding: 0;
+  list-style: none;
+  padding: 0;
 }
-
-/* Encabezado con Flexbox */
-
-.encabezado {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    padding: 20px;
-    border-bottom: 1px solid #586342;
-}
-
-/* Secciones de contenido */
-
-.seccion {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-    padding: 20px;
-    margin-bottom: 30px;
-    text-align: center;
-}
-
-/* Tarjeta de contacto */
-
-.tarjeta-contacto {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 20px;
-    padding: 30px;
-    background-color: #FFFFFF;
-    border: 1px solid #586342;
-    border-radius: 12px;
-    width: 100%;
-    max-width: 600px;
-}
-
-/* Formulario de contacto */
-
-.formulario {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    padding: 20px;
-    width: 100%;
-    text-align: left;
-}
-
-/* Campos del formulario */
-
-.campo {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-}
-
-.entrada {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #586342;
-    border-radius: 6px;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 1rem;
-    color: #39452F;
-}
-
-/* Botón de enviar */
-
-.boton {
-    background-color: #39452F;
-    color: #F5F1E8;
-    padding: 15px 30px;
-    border: none;
-    border-radius: 8px;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 1rem;
-    font-weight: 600;
-    cursor: pointer;
-}
-
-/* Lista de servicios */
-
-.servicios ul {
-    list-style-position: inside;
-}
-
-
-/* Imágenes responsive */
-
-.imagen-responsive {
-    max-width: 100%;
-    height: auto;
-}
-
-/* PREENTREGA 4 - CSS GRID */
-
-/* Diseño de inicio para celulares y tablets */
-
-.grid-inicio {
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-areas:
-        "bienvenida"
-        "tienda"
-        "servicios";
-    gap: 20px;
-}
-
-.bienvenida {
-    grid-area: bienvenida;
-}
-
-.nuestra-tienda {
-    grid-area: tienda;
-}
-
-.servicios {
-    grid-area: servicios;
-}
-
-/* Diseño de contacto para celulares y tablets */
-
-.contacto {
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-areas:
-        "titulo"
-        "descripcion"
-        "foto"
-        "formulario";
-    gap: 20px;
-    justify-items: center;
-    align-items: center;
-}
-
-.contacto>.titulo {
-    grid-area: titulo;
-}
-
-.descripcion-contacto {
-    grid-area: descripcion;
-}
-
-.foto-contacto {
-    grid-area: foto;
-    width: 100%;
-    max-width: 500px;
-}
-
-.tarjeta-contacto {
-    grid-area: formulario;
-}
-
-/* Diseño para escritorio desde 1024px */
-
-@media (min-width: 1024px) {
-    .encabezado {
-        flex-direction: row;
-        justify-content: space-between;
-    }
-
-    /* Página de inicio */
-
-    .grid-inicio {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        grid-template-areas:
-            "bienvenida bienvenida"
-            "tienda servicios";
-        gap: 30px;
-    }
-
-    /* Página de contacto */
-
-    .contacto {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        grid-template-areas:
-            "titulo titulo"
-            "descripcion descripcion"
-            "foto formulario";
-        gap: 30px;
-    }
-}
-
-/* PREENTREGA 5 - BOOTSTRAP */
-
-/* Carrusel de imágenes */
-
-.carrusel-jacinta {
-    width: 100%;
-    max-width: 420px;
-    border-radius: 15px;
-    overflow: hidden;
-    box-shadow: 0 4px 15px rgba(57, 69, 47, 0.2);
-}
-
-.carrusel-jacinta .carousel-item img {
-    aspect-ratio: 3 / 4;
-    object-fit: cover;
-    object-position: center;
-}
-
-/* Acordeón de servicios */
-
-.acordeon-jacinta {
-    width: 100%;
-    max-width: 550px;
-    text-align: left;
-
-    --bs-accordion-bg: #FFFFFF;
-    --bs-accordion-color: #39452F;
-    --bs-accordion-border-color: #586342;
-    --bs-accordion-border-radius: 12px;
-    --bs-accordion-btn-color: #39452F;
-    --bs-accordion-active-bg: #39452F;
-    --bs-accordion-active-color: #F5F1E8;
-    --bs-accordion-btn-focus-box-shadow:
-        0 0 0 3px rgba(88, 99, 66, 0.35);
-}
-
-.acordeon-jacinta .accordion-button {
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 600;
-    padding: 20px;
-}
-
-.acordeon-jacinta .accordion-body {
-    padding: 20px;
-    line-height: 1.6;
-}
-
-.acordeon-jacinta .accordion-button:not(.collapsed)::after {
-    filter: brightness(0) invert(1);
-}
-
-/* Tarjetas de productos */
-
-.tarjeta-producto {
-    background-color: #FFFFFF;
-    border: 1px solid #586342;
-    border-radius: 15px;
-    overflow: hidden;
-    color: #39452F;
-    box-shadow: 0 4px 12px rgba(57, 69, 47, 0.15);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.tarjeta-producto .card-img-top {
-    width: 100%;
-    aspect-ratio: 3 / 4;
-    object-fit: cover;
-}
-
-.tarjeta-producto .card-body {
-    padding: 25px;
-    gap: 15px;
-}
-
-.tarjeta-producto:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(57, 69, 47, 0.25);
-}
-
-/* PREENTREGA 5 - ESTADOS INTERACTIVOS */
-
-/* Enlaces del menú de navegación */
-
-.enlace {
-    transition: color 0.3s ease,
-        background-color 0.3s ease;
-    border-radius: 6px;
-}
-
-.enlace:hover {
-    color: #805A38;
-    background-color: #E8E3D6;
-}
-
-.enlace:focus {
-    color: #805A38;
-    outline: 2px solid #586342;
-    outline-offset: 4px;
-}
-
-.enlace:active {
-    color: #FFFFFF;
-    background-color: #39452F;
-}
-
-/* Botones del sitio */
-
-.boton {
-    transition: background-color 0.3s ease,
-        transform 0.3s ease,
-        box-shadow 0.3s ease;
-}
-
-.boton:hover {
-    background-color: #586342;
-    color: #FFFFFF;
-    transform: translateY(-3px);
-}
-
-.boton:focus {
-    background-color: #586342;
-    color: #FFFFFF;
-    outline: 3px solid #805A38;
-    outline-offset: 3px;
-}
-
-.boton:active {
-    background-color: #805A38;
-    color: #FFFFFF;
-    transform: scale(0.96);
-}
-
-/* Campos del formulario */
-
-.entrada {
-    transition: border-color 0.3s ease,
-        box-shadow 0.3s ease;
-}
-
-.entrada:focus {
-    border-color: #805A38;
-    outline: 2px solid #805A38;
-    outline-offset: 2px;
-    box-shadow: 0 0 8px rgba(128, 90, 56, 0.3);
-}
-
-/* Interacción de las tarjetas */
-
-.tarjeta-producto:focus-within {
-    box-shadow: 0 0 12px rgba(57, 69, 47, 0.4);
-}
-
-.tarjeta-producto:active {
-    transform: scale(0.98);
-}
-
-/* Redes sociales */
 
 .rrss {
-    transition: transform 0.3s ease;
+  height: 5vh;
+  width: auto;
+  transition: transform 0.3s ease;
 }
 
 .rrss:hover,
 .redes-sociales a:focus .rrss {
-    transform: scale(1.15);
+  transform: scale(1.15);
 }
 
 .redes-sociales a:active .rrss {
-    transform: scale(0.95);
+  transform: scale(0.95);
 }
 
-/* Imagen de Nosotros */
-
-.imagen-nosotros {
-    width: 100%;
-    max-width: 450px;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 15px;
+.seccion {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  margin-bottom: 30px;
+  text-align: center;
 }
 
-/* Imagen de Ubicación */
-
-.imagen-ubicacion {
-    width: 100%;
-    max-width: 500px;
-    height: auto;
-    border-radius: 15px;
+.grid-inicio {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas: "bienvenida" "tienda" "servicios";
+  gap: 20px;
+}
+@media (min-width: 1024px) {
+  .grid-inicio {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "bienvenida bienvenida" "tienda servicios";
+    gap: 30px;
+  }
 }
 
-/* Imagen de Contacto */
-
-.imagen-contacto {
-    width: 100%;
-    max-width: 500px;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 15px;
+.bienvenida {
+  grid-area: bienvenida;
 }
 
-/* WhatsApp flotante */
-
-.whatsapp-flotante {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    width: 60px;
-    height: 60px;
-    background-color: #25D366;
-    color: #FFFFFF;
-    border-radius: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 32px;
-    text-decoration: none;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-    z-index: 1000;
-    transition: background-color 0.3s ease,
-        transform 0.3s ease;
+.nuestra-tienda {
+  grid-area: tienda;
 }
 
-.whatsapp-flotante:hover {
-    background-color: #1DA851;
-    color: #FFFFFF;
-    transform: scale(1.1);
+.servicios {
+  grid-area: servicios;
+}
+.servicios ul {
+  list-style-position: inside;
 }
 
-.whatsapp-flotante:focus {
-    outline: 3px solid #39452F;
-    outline-offset: 4px;
+.contacto {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas: "titulo" "descripcion" "foto" "formulario";
+  gap: 20px;
+  justify-items: center;
+  align-items: center;
+}
+@media (min-width: 1024px) {
+  .contacto {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "titulo titulo" "descripcion descripcion" "foto formulario";
+    gap: 30px;
+  }
+}
+.contacto > .titulo {
+  grid-area: titulo;
 }
 
-.whatsapp-flotante:active {
-    background-color: #128C7E;
-    transform: scale(0.95);
+.descripcion-contacto {
+  grid-area: descripcion;
 }
 
-/* Mejoras responsive para celulares pequeños */
+.foto-contacto {
+  grid-area: foto;
+  width: 100%;
+  max-width: 500px;
+}
 
 @media (max-width: 480px) {
+  .seccion {
+    padding: 15px;
+    gap: 15px;
+  }
+}
+.tarjeta-contacto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 30px;
+  background-color: #FFFFFF;
+  border: 1px solid #586342;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 600px;
+  grid-area: formulario;
+}
+@media (max-width: 480px) {
+  .tarjeta-contacto {
+    padding: 15px;
+    min-width: 0;
+  }
+}
 
-    .encabezado {
-        padding: 12px;
-    }
+.tarjeta-producto {
+  background-color: #FFFFFF;
+  border: 1px solid #586342;
+  border-radius: 15px;
+  overflow: hidden;
+  color: #39452F;
+  box-shadow: 0 4px 12px rgba(57, 69, 47, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.tarjeta-producto .card-img-top {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+.tarjeta-producto .card-body {
+  padding: 25px;
+  gap: 15px;
+}
+.tarjeta-producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(57, 69, 47, 0.25);
+}
+.tarjeta-producto:focus-within {
+  box-shadow: 0 0 12px rgba(57, 69, 47, 0.4);
+}
+.tarjeta-producto:active {
+  transform: scale(0.98);
+}
 
-    .titulo {
-        font-size: 2rem;
-    }
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  width: 100%;
+  text-align: left;
+}
+@media (max-width: 480px) {
+  .formulario {
+    padding: 10px;
+  }
+}
 
-    .subtitulo {
-        font-size: 1.5rem;
-    }
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
 
-    .seccion {
-        padding: 15px;
-        gap: 15px;
-    }
+.entrada {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #586342;
+  border-radius: 6px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  color: #39452F;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.entrada:focus {
+  border-color: #805A38;
+  outline: 2px solid #805A38;
+  outline-offset: 2px;
+  box-shadow: 0 0 8px rgba(128, 90, 56, 0.3);
+}
 
-    .tarjeta-contacto {
-        padding: 15px;
-        min-width: 0;
-    }
+.boton {
+  background-color: #39452F;
+  color: #F5F1E8;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 8px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+@media (max-width: 480px) {
+  .boton {
+    padding: 12px 20px;
+  }
+}
+.boton:hover {
+  background-color: #586342;
+  color: #FFFFFF;
+  transform: translateY(-3px);
+}
+.boton:focus {
+  background-color: #586342;
+  color: #FFFFFF;
+  outline: 3px solid #805A38;
+  outline-offset: 3px;
+}
+.boton:active {
+  background-color: #805A38;
+  color: #FFFFFF;
+  transform: scale(0.96);
+}
 
-    .formulario {
-        padding: 10px;
-    }
+.whatsapp-flotante {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background-color: #25D366;
+  color: #FFFFFF;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+@media (max-width: 480px) {
+  .whatsapp-flotante {
+    width: 50px;
+    height: 50px;
+    bottom: 15px;
+    right: 15px;
+  }
+}
+.whatsapp-flotante:hover {
+  background-color: #1DA851;
+  color: #FFFFFF;
+  transform: scale(1.1);
+}
+.whatsapp-flotante:focus {
+  outline: 3px solid #39452F;
+  outline-offset: 4px;
+}
+.whatsapp-flotante:active {
+  background-color: #128C7E;
+  transform: scale(0.95);
+}
 
-    .boton {
-        padding: 12px 20px;
-    }
+.imagen-responsive {
+  max-width: 100%;
+  height: auto;
+}
 
-    .whatsapp-flotante {
-        width: 50px;
-        height: 50px;
-        bottom: 15px;
-        right: 15px;
-    }
+.imagen-nosotros {
+  width: 100%;
+  max-width: 450px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 15px;
+}
+
+.imagen-ubicacion {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 15px;
+}
+
+.imagen-contacto {
+  width: 100%;
+  max-width: 500px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 15px;
+}
+
+.carrusel-jacinta {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(57, 69, 47, 0.2);
+}
+.carrusel-jacinta .carousel-item img {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center;
+}
+
+.acordeon-jacinta {
+  width: 100%;
+  max-width: 550px;
+  text-align: left;
+  --bs-accordion-bg: #FFFFFF;
+  --bs-accordion-color: #39452F;
+  --bs-accordion-border-color: #586342;
+  --bs-accordion-border-radius: 12px;
+  --bs-accordion-btn-color: #39452F;
+  --bs-accordion-active-bg: #39452F;
+  --bs-accordion-active-color: #F5F1E8;
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 3px rgba(88, 99, 66, 0.35);
+}
+.acordeon-jacinta .accordion-button {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  padding: 20px;
+}
+.acordeon-jacinta .accordion-button:not(.collapsed)::after {
+  filter: brightness(0) invert(1);
+}
+.acordeon-jacinta .accordion-body {
+  padding: 20px;
+  line-height: 1.6;
 }

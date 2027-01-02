@@ -1,0 +1,30 @@
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+.imagen-responsive {
+    max-width: v.$ancho-total;
+    height: auto;
+}
+
+.imagen-nosotros {
+    width: v.$ancho-total;
+    max-width: v.$ancho-nosotros;
+    @include m.recorte(v.$proporcion-nosotros);
+    object-position: center;
+    border-radius: v.$radio-imagen;
+}
+
+.imagen-ubicacion {
+    width: v.$ancho-total;
+    max-width: v.$ancho-foto;
+    height: auto;
+    border-radius: v.$radio-imagen;
+}
+
+.imagen-contacto {
+    width: v.$ancho-total;
+    max-width: v.$ancho-foto;
+    @include m.recorte(v.$proporcion-contacto);
+    object-position: center;
+    border-radius: v.$radio-imagen;
+}
